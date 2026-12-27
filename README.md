@@ -11,6 +11,7 @@ Your workouts, streak, chosen buddy, and unlocked keepsakes stay saved privately
 
 ## What’s included
 
+- **All 55 workouts (`devteamdrew/gym3d` + Sprout originals):** Every machine, bench, rack, cable, bar, cardio piece, and mobility prop (Chest 8, Back 5, Legs 14, Shoulders 6, Arms 6, Cables 3, Core 3, Cardio 6, Mobility 4) — all animated in Sprout's pastel 2D cartoon style with 22 custom icons and real easing/iso-lateral motion math.
 - **Clean opening & workout flow:** Opens straight into Sprout without prompting you to pick or switch characters at startup.
 - **Journey → Profile & Customize:** Live interactive buddy studio where you can switch between **Pip**, **Mochi**, and **Boba**, preview unlocked **Keepsakes & Gear** (kept hidden until earned), and manage app preferences.
-- **Redesigned Routines builder:** Editable hero banner with a live waving buddy and Cardio/Strength/Mobility balance bar, starter templates carousel, numbered **Your Flow** timeline with expandable **Tune** controls (sets, reps/weight/pace, custom rest timer, focus notes, and optional per-move buddy override), and a filterable **Add Moves** library with custom illustrated icons.
+- **Redesigned Routines builder:** Editable hero banner with a live waving buddy and Cardio/Strength/Mobility balance bar, 8 starter templates (including **Push Day**, **Pull Day**, and **Leg Day**), numbered **Your Flow** timeline with expandable **Tune** controls, plus live search and scrollable muscle-group filter tabs across all 55 moves.
